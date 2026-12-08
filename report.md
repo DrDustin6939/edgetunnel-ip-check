@@ -1,6 +1,6 @@
 # 代理检测日报
 
-**检测时间**：2026-12-07 13:09:42 (北京时间)
+**检测时间**：2026-12-08 17:00:54 (北京时间)
 **并发数**：16
 
 ## 概况
@@ -18,18 +18,18 @@
 
 | 代理地址 | 端口 | 协议栈 | IPv4 | IPv6 | 响应时间 |
 |----------|------|--------|------|------|----------|
-| 104.238.151.14 | 443 | ipv4_only | true | false | 163ms |
-| 155.248.181.189 | 443 | ipv4_only | true | false | 183ms |
-| 141.147.174.243 | 443 | ipv6_only | false | true | 353ms |
-| 154.83.91.134 | 443 | ipv6_only | false | true | 678ms |
-| 150.230.212.247 | 443 | ipv6_only | false | true | 172ms |
-| 139.162.74.90 | 4433 | ipv6_only | false | true | 222ms |
-| 140.83.50.165 | 443 | ipv6_only | false | true | 178ms |
-| 151.242.74.169 | 10443 | ipv6_only | false | true | 327ms |
-| 132.145.126.33 | 443 | ipv4_only | true | false | 166ms |
-| 140.235.37.198 | 443 | ipv6_only | false | true | 171ms |
-| 150.230.107.220 | 443 | ipv4_only | true | false | 492ms |
-| 151.145.78.30 | 443 | ipv4_only | true | false | 499ms |
+| 104.238.151.14 | 443 | ipv4_only | true | false | 110ms |
+| 155.248.181.189 | 443 | ipv4_only | true | false | 124ms |
+| 141.147.174.243 | 443 | ipv6_only | false | true | 247ms |
+| 154.83.91.134 | 443 | ipv6_only | false | true | 471ms |
+| 150.230.212.247 | 443 | ipv6_only | false | true | 123ms |
+| 139.162.74.90 | 4433 | ipv6_only | false | true | 111ms |
+| 140.83.50.165 | 443 | ipv6_only | false | true | 111ms |
+| 151.242.74.169 | 10443 | ipv6_only | false | true | 212ms |
+| 132.145.126.33 | 443 | ipv4_only | true | false | 123ms |
+| 140.235.37.198 | 443 | ipv6_only | false | true | 102ms |
+| 150.230.107.220 | 443 | ipv4_only | true | false | 324ms |
+| 151.145.78.30 | 443 | ipv4_only | true | false | 414ms |
 
 ---
 
@@ -163,12 +163,12 @@
 
 | 探针 | 状态 | 连接(ms) | TLS(ms) | HTTP(ms) | 状态码 | 错误信息 |
 |------|------|----------|---------|----------|--------|----------|
-| IPv4 | false | 164 | 162 | 558 | 400 | unexpected status: 400 body: <HTML><HEAD>
+| IPv4 | false | 120 | 122 | 242 | 400 | unexpected status: 400 body: <HTML><HEAD>
 <TITLE>Invalid URL</TITLE>
 </HEAD><BODY>
 <H1>Invalid URL</H1>
 The requested URL "&#91;no&#32;URL&#93;", is  |
-| IPv6 | false | 161 | 162 | 321 | 400 | unexpected status: 400 body: <HTML><HEAD>
+| IPv6 | false | 120 | 122 | 242 | 400 | unexpected status: 400 body: <HTML><HEAD>
 <TITLE>Invalid URL</TITLE>
 </HEAD><BODY>
 <H1>Invalid URL</H1>
@@ -500,12 +500,12 @@ The requested URL "&#91;no&#32;URL&#93;", is  |
 
 | 探针 | 状态 | 连接(ms) | TLS(ms) | HTTP(ms) | 状态码 | 错误信息 |
 |------|------|----------|---------|----------|--------|----------|
-| IPv4 | false | 181 | 179 | 365 | 400 | unexpected status: 400 body: <HTML><HEAD>
+| IPv4 | false | 97 | 103 | 250 | 400 | unexpected status: 400 body: <HTML><HEAD>
 <TITLE>Invalid URL</TITLE>
 </HEAD><BODY>
 <H1>Invalid URL</H1>
 The requested URL "&#91;no&#32;URL&#93;", is  |
-| IPv6 | false | 180 | 178 | 359 | 400 | unexpected status: 400 body: <HTML><HEAD>
+| IPv6 | false | 111 | 113 | 241 | 400 | unexpected status: 400 body: <HTML><HEAD>
 <TITLE>Invalid URL</TITLE>
 </HEAD><BODY>
 <H1>Invalid URL</H1>
@@ -515,8 +515,8 @@ The requested URL "&#91;no&#32;URL&#93;", is  |
 
 | 探针 | 状态 | 连接(ms) | TLS(ms) | HTTP(ms) | 状态码 | 错误信息 |
 |------|------|----------|---------|----------|--------|----------|
-| IPv4 | false | 183 | 185 | 414 | 403 | unexpected status: 403 body: {"type":"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-1xxx-errors/error-1034/" |
-| IPv6 | false | 171 | 172 | 382 | 403 | unexpected status: 403 body: {"type":"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-1xxx-errors/error-1034/" |
+| IPv4 | false | 108 | 110 | 262 | 403 | unexpected status: 403 body: {"type":"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-1xxx-errors/error-1034/" |
+| IPv6 | false | 105 | 106 | 254 | 403 | unexpected status: 403 body: {"type":"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-1xxx-errors/error-1034/" |
 
 ### 89.125.244.195:443
 
@@ -536,8 +536,8 @@ The requested URL "&#91;no&#32;URL&#93;", is  |
 
 | 探针 | 状态 | 连接(ms) | TLS(ms) | HTTP(ms) | 状态码 | 错误信息 |
 |------|------|----------|---------|----------|--------|----------|
-| IPv4 | false | 187 | 194 | 418 | 403 | unexpected status: 403 body: {"type":"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-1xxx-errors/error-1034/" |
-| IPv6 | false | 188 | 193 | 417 | 403 | unexpected status: 403 body: {"type":"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-1xxx-errors/error-1034/" |
+| IPv4 | false | 107 | 129 | 260 | 403 | unexpected status: 403 body: {"type":"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-1xxx-errors/error-1034/" |
+| IPv6 | false | 110 | 124 | 271 | 403 | unexpected status: 403 body: {"type":"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-1xxx-errors/error-1034/" |
 
 ### 153.121.32.71:443
 
@@ -655,8 +655,8 @@ The requested URL "&#91;no&#32;URL&#93;", is  |
 
 | 探针 | 状态 | 连接(ms) | TLS(ms) | HTTP(ms) | 状态码 | 错误信息 |
 |------|------|----------|---------|----------|--------|----------|
-| IPv4 | false | 185 | - | - | - | TLS Alert: level=2, desc=80 |
-| IPv6 | false | 188 | - | - | - | TLS Alert: level=2, desc=80 |
+| IPv4 | false | 112 | - | - | - | TLS Alert: level=2, desc=80 |
+| IPv6 | false | 101 | - | - | - | TLS Alert: level=2, desc=80 |
 
 ### 138.3.220.224:443
 
@@ -851,12 +851,12 @@ The requested URL "&#91;no&#32;URL&#93;", is  |
 
 | 探针 | 状态 | 连接(ms) | TLS(ms) | HTTP(ms) | 状态码 | 错误信息 |
 |------|------|----------|---------|----------|--------|----------|
-| IPv4 | false | 180 | 177 | 378 | 400 | unexpected status: 400 body: <HTML><HEAD>
+| IPv4 | false | 111 | 110 | 230 | 400 | unexpected status: 400 body: <HTML><HEAD>
 <TITLE>Invalid URL</TITLE>
 </HEAD><BODY>
 <H1>Invalid URL</H1>
 The requested URL "&#91;no&#32;URL&#93;", is  |
-| IPv6 | false | 181 | 177 | 363 | 400 | unexpected status: 400 body: <HTML><HEAD>
+| IPv6 | false | 107 | 105 | 208 | 400 | unexpected status: 400 body: <HTML><HEAD>
 <TITLE>Invalid URL</TITLE>
 </HEAD><BODY>
 <H1>Invalid URL</H1>
@@ -908,8 +908,8 @@ The requested URL "&#91;no&#32;URL&#93;", is  |
 
 | 探针 | 状态 | 连接(ms) | TLS(ms) | HTTP(ms) | 状态码 | 错误信息 |
 |------|------|----------|---------|----------|--------|----------|
-| IPv4 | false | 3745 | 154 | - | - | http read timeout after 9999ms |
-| IPv6 | false | 3746 | 152 | - | - | http read timeout after 9999ms |
+| IPv4 | false | 3606 | 91 | 225 | - | empty response |
+| IPv6 | false | 3609 | 91 | - | - | http read timeout after 9999ms |
 
 ### 172.105.212.126:10001
 
@@ -1188,8 +1188,8 @@ The requested URL "&#91;no&#32;URL&#93;", is  |
 
 | 探针 | 状态 | 连接(ms) | TLS(ms) | HTTP(ms) | 状态码 | 错误信息 |
 |------|------|----------|---------|----------|--------|----------|
-| IPv4 | false | 170 | 166 | 332 | 200 | invalid json response: Unexpected token '<', "<!DOCTYPE "... is not valid JSON |
-| IPv6 | false | 168 | 168 | 331 | 200 | invalid json response: Unexpected token '<', "<!DOCTYPE "... is not valid JSON |
+| IPv4 | false | 97 | 95 | 187 | 200 | invalid json response: Unexpected token '<', "<!DOCTYPE "... is not valid JSON |
+| IPv6 | false | 96 | 96 | 187 | 200 | invalid json response: Unexpected token '<', "<!DOCTYPE "... is not valid JSON |
 
 ### 103.47.186.14:443
 
@@ -1286,16 +1286,8 @@ The requested URL "&#91;no&#32;URL&#93;", is  |
 
 | 探针 | 状态 | 连接(ms) | TLS(ms) | HTTP(ms) | 状态码 | 错误信息 |
 |------|------|----------|---------|----------|--------|----------|
-| IPv4 | false | 170 | 475 | 327 | 400 | unexpected status: 400 body: <HTML><HEAD>
-<TITLE>Invalid URL</TITLE>
-</HEAD><BODY>
-<H1>Invalid URL</H1>
-The requested URL "&#91;no&#32;URL&#93;", is  |
-| IPv6 | false | 173 | 474 | 342 | 400 | unexpected status: 400 body: <HTML><HEAD>
-<TITLE>Invalid URL</TITLE>
-</HEAD><BODY>
-<H1>Invalid URL</H1>
-The requested URL "&#91;no&#32;URL&#93;", is  |
+| IPv4 | false | - | - | - | - | tcp connect timeout after 9999ms |
+| IPv6 | false | - | - | - | - | tcp connect timeout after 9999ms |
 
 ### 142.248.136.72:443
 
@@ -1308,15 +1300,15 @@ The requested URL "&#91;no&#32;URL&#93;", is  |
 
 | 探针 | 状态 | 连接(ms) | TLS(ms) | HTTP(ms) | 状态码 | 错误信息 |
 |------|------|----------|---------|----------|--------|----------|
-| IPv4 | false | 346 | - | - | - | TLS Alert: level=2, desc=112 |
-| IPv6 | false | 347 | - | - | - | TLS Alert: level=2, desc=112 |
+| IPv4 | false | 208 | - | - | - | TLS Alert: level=2, desc=112 |
+| IPv6 | false | 217 | - | - | - | TLS Alert: level=2, desc=112 |
 
 ### 149.62.44.249:443
 
 | 探针 | 状态 | 连接(ms) | TLS(ms) | HTTP(ms) | 状态码 | 错误信息 |
 |------|------|----------|---------|----------|--------|----------|
-| IPv4 | false | 326 | - | - | - | TLS Alert: level=2, desc=80 |
-| IPv6 | false | 334 | - | - | - | TLS Alert: level=2, desc=80 |
+| IPv4 | false | 308 | - | - | - | TLS Alert: level=2, desc=80 |
+| IPv6 | false | 312 | - | - | - | TLS Alert: level=2, desc=80 |
 
 ### 154.19.186.134:443
 
@@ -1329,12 +1321,12 @@ The requested URL "&#91;no&#32;URL&#93;", is  |
 
 | 探针 | 状态 | 连接(ms) | TLS(ms) | HTTP(ms) | 状态码 | 错误信息 |
 |------|------|----------|---------|----------|--------|----------|
-| IPv4 | false | 645 | 152 | 311 | 400 | unexpected status: 400 body: <HTML><HEAD>
+| IPv4 | false | 523 | 127 | 249 | 400 | unexpected status: 400 body: <HTML><HEAD>
 <TITLE>Invalid URL</TITLE>
 </HEAD><BODY>
 <H1>Invalid URL</H1>
 The requested URL "&#91;no&#32;URL&#93;", is  |
-| IPv6 | false | 655 | 166 | 338 | 400 | unexpected status: 400 body: <HTML><HEAD>
+| IPv6 | false | 506 | 97 | 189 | 400 | unexpected status: 400 body: <HTML><HEAD>
 <TITLE>Invalid URL</TITLE>
 </HEAD><BODY>
 <H1>Invalid URL</H1>
@@ -1351,15 +1343,15 @@ The requested URL "&#91;no&#32;URL&#93;", is  |
 
 | 探针 | 状态 | 连接(ms) | TLS(ms) | HTTP(ms) | 状态码 | 错误信息 |
 |------|------|----------|---------|----------|--------|----------|
-| IPv4 | false | 904 | 430 | 545 | 404 | unexpected status: 404 body: Not Found - Request ID: 01M97EF9R2KRNJBXQ33XTGHT07 |
-| IPv6 | false | 906 | 418 | 524 | 404 | unexpected status: 404 body: Not Found - Request ID: 01M97EF9QQNV3DBXB111JQRBPE |
+| IPv4 | false | 1733 | 331 | 314 | 404 | unexpected status: 404 body: Not Found - Request ID: 01M9AE3C2XWYA9VKZQ1NSZ2NQW |
+| IPv6 | false | 1736 | 333 | 321 | 404 | unexpected status: 404 body: Not Found - Request ID: 01M9AE3C3SYWJNF4043WC0CYPJ |
 
 ### 154.36.176.84:443
 
 | 探针 | 状态 | 连接(ms) | TLS(ms) | HTTP(ms) | 状态码 | 错误信息 |
 |------|------|----------|---------|----------|--------|----------|
-| IPv4 | false | 1159 | 257 | 771 | 200 | invalid json response: Unexpected token '<', "<!DOCTYPE "... is not valid JSON |
-| IPv6 | false | 1165 | 260 | 787 | 200 | invalid json response: Unexpected token '<', "<!DOCTYPE "... is not valid JSON |
+| IPv4 | false | 1890 | 156 | 466 | 200 | invalid json response: Unexpected token '<', "<!DOCTYPE "... is not valid JSON |
+| IPv6 | false | 1889 | 152 | 452 | 200 | invalid json response: Unexpected token '<', "<!DOCTYPE "... is not valid JSON |
 
 ### 154.83.91.206:443
 
@@ -1372,8 +1364,8 @@ The requested URL "&#91;no&#32;URL&#93;", is  |
 
 | 探针 | 状态 | 连接(ms) | TLS(ms) | HTTP(ms) | 状态码 | 错误信息 |
 |------|------|----------|---------|----------|--------|----------|
-| IPv4 | false | 1317 | 151 | 357 | 404 | unexpected status: 404 |
-| IPv6 | false | 1329 | 158 | 371 | 404 | unexpected status: 404 |
+| IPv4 | false | 3853 | 119 | 280 | 404 | unexpected status: 404 |
+| IPv6 | false | 3863 | 129 | 300 | 404 | unexpected status: 404 |
 
 ### 154.83.93.180:443
 
@@ -1383,4 +1375,4 @@ The requested URL "&#91;no&#32;URL&#93;", is  |
 | IPv6 | false | - | - | - | - | tcp connect timeout after 9999ms |
 
 
-> 本报告由 GitHub Actions 自动生成，每日 2026-12-07 更新。
+> 本报告由 GitHub Actions 自动生成，每日 2026-12-08 更新。
