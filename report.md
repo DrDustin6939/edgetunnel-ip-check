@@ -1,6 +1,6 @@
 # 代理检测日报
 
-**检测时间**：2026-12-18 11:10:56 (北京时间)
+**检测时间**：2026-12-19 11:03:57 (北京时间)
 **并发数**：16
 
 ## 概况
@@ -8,9 +8,9 @@
 | 项目 | 数值 |
 |------|------|
 | 检测总数 | 196 |
-| 成功数量 | 11 |
-| 失败数量 | 185 |
-| 成功率 | 5.6% |
+| 成功数量 | 12 |
+| 失败数量 | 184 |
+| 成功率 | 6.1% |
 
 ---
 
@@ -18,17 +18,18 @@
 
 | 代理地址 | 端口 | 协议栈 | IPv4 | IPv6 | 响应时间 |
 |----------|------|--------|------|------|----------|
-| 104.238.151.14 | 443 | ipv4_only | true | false | 170ms |
-| 155.248.181.189 | 443 | ipv4_only | true | false | 160ms |
-| 141.147.174.243 | 443 | ipv6_only | false | true | 347ms |
-| 154.83.91.134 | 443 | ipv6_only | false | true | 720ms |
-| 150.230.212.247 | 443 | ipv6_only | false | true | 169ms |
-| 140.83.50.165 | 443 | ipv6_only | false | true | 165ms |
-| 151.242.74.169 | 10443 | ipv6_only | false | true | 304ms |
-| 132.145.126.33 | 443 | ipv4_only | true | false | 174ms |
-| 140.235.37.198 | 443 | ipv6_only | false | true | 175ms |
-| 150.230.107.220 | 443 | ipv4_only | true | false | 513ms |
-| 151.145.78.30 | 443 | ipv4_only | true | false | 671ms |
+| 104.238.151.14 | 443 | ipv4_only | true | false | 157ms |
+| 155.248.181.189 | 443 | ipv4_only | true | false | 157ms |
+| 141.147.174.243 | 443 | ipv6_only | false | true | 318ms |
+| 154.83.91.134 | 443 | ipv6_only | false | true | 667ms |
+| 150.230.212.247 | 443 | ipv6_only | false | true | 151ms |
+| 140.83.50.165 | 443 | ipv6_only | false | true | 170ms |
+| 151.242.74.169 | 10443 | ipv6_only | false | true | 313ms |
+| 166.88.95.214 | 51294 | ipv6_only | false | true | 626ms |
+| 132.145.126.33 | 443 | ipv4_only | true | false | 154ms |
+| 140.235.37.198 | 443 | ipv6_only | false | true | 172ms |
+| 150.230.107.220 | 443 | ipv4_only | true | false | 508ms |
+| 151.145.78.30 | 443 | ipv4_only | true | false | 649ms |
 
 ---
 
@@ -42,6 +43,7 @@
 150.230.212.247:443#JP Inzai AS31898 Oracle Corporation
 140.83.50.165:443#JP Osaka AS13335 Cloudflare London, LLC
 151.242.74.169:10443#JP Tokyo AS63473 HostHatch Tokyo
+166.88.95.214:51294#JP Osaka AS149440 Evoxt.com
 132.145.126.33:443#JP Inzai AS31898 Oracle Public Cloud
 140.235.37.198:443#JP Kanda-jinbōchō AS51847 ByteVirt LLC
 150.230.107.220:443#JP Inzai AS31898 Oracle Corporation
@@ -490,12 +492,12 @@
 
 | 探针 | 状态 | 连接(ms) | TLS(ms) | HTTP(ms) | 状态码 | 错误信息 |
 |------|------|----------|---------|----------|--------|----------|
-| IPv4 | false | 165 | 169 | 334 | 400 | unexpected status: 400 body: <HTML><HEAD>
+| IPv4 | false | 152 | 152 | 343 | 400 | unexpected status: 400 body: <HTML><HEAD>
 <TITLE>Invalid URL</TITLE>
 </HEAD><BODY>
 <H1>Invalid URL</H1>
 The requested URL "&#91;no&#32;URL&#93;", is  |
-| IPv6 | false | 164 | 165 | 325 | 400 | unexpected status: 400 body: <HTML><HEAD>
+| IPv6 | false | 148 | 146 | 291 | 400 | unexpected status: 400 body: <HTML><HEAD>
 <TITLE>Invalid URL</TITLE>
 </HEAD><BODY>
 <H1>Invalid URL</H1>
@@ -505,8 +507,8 @@ The requested URL "&#91;no&#32;URL&#93;", is  |
 
 | 探针 | 状态 | 连接(ms) | TLS(ms) | HTTP(ms) | 状态码 | 错误信息 |
 |------|------|----------|---------|----------|--------|----------|
-| IPv4 | false | 166 | 172 | 380 | 403 | unexpected status: 403 body: {"type":"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-1xxx-errors/error-1034/" |
-| IPv6 | false | 165 | 170 | 378 | 403 | unexpected status: 403 body: {"type":"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-1xxx-errors/error-1034/" |
+| IPv4 | false | 156 | 158 | 357 | 403 | unexpected status: 403 body: {"type":"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-1xxx-errors/error-1034/" |
+| IPv6 | false | 149 | 154 | 339 | 403 | unexpected status: 403 body: {"type":"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-1xxx-errors/error-1034/" |
 
 ### 89.125.244.195:443
 
@@ -526,8 +528,8 @@ The requested URL "&#91;no&#32;URL&#93;", is  |
 
 | 探针 | 状态 | 连接(ms) | TLS(ms) | HTTP(ms) | 状态码 | 错误信息 |
 |------|------|----------|---------|----------|--------|----------|
-| IPv4 | false | 197 | 617 | 396 | 403 | unexpected status: 403 body: {"type":"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-1xxx-errors/error-1034/" |
-| IPv6 | false | 209 | 603 | 419 | 403 | unexpected status: 403 body: {"type":"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-1xxx-errors/error-1034/" |
+| IPv4 | false | 161 | 170 | 362 | 403 | unexpected status: 403 body: {"type":"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-1xxx-errors/error-1034/" |
+| IPv6 | false | 160 | 170 | 363 | 403 | unexpected status: 403 body: {"type":"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-1xxx-errors/error-1034/" |
 
 ### 153.121.32.71:443
 
@@ -645,8 +647,8 @@ The requested URL "&#91;no&#32;URL&#93;", is  |
 
 | 探针 | 状态 | 连接(ms) | TLS(ms) | HTTP(ms) | 状态码 | 错误信息 |
 |------|------|----------|---------|----------|--------|----------|
-| IPv4 | false | 148 | - | - | - | TLS Alert: level=2, desc=80 |
-| IPv6 | false | 153 | - | - | - | TLS Alert: level=2, desc=80 |
+| IPv4 | false | 163 | - | - | - | TLS Alert: level=2, desc=80 |
+| IPv6 | false | 159 | - | - | - | TLS Alert: level=2, desc=80 |
 
 ### 138.3.220.224:443
 
@@ -680,8 +682,8 @@ The requested URL "&#91;no&#32;URL&#93;", is  |
 
 | 探针 | 状态 | 连接(ms) | TLS(ms) | HTTP(ms) | 状态码 | 错误信息 |
 |------|------|----------|---------|----------|--------|----------|
-| IPv4 | false | - | - | - | - | tcp connect timeout after 9999ms |
-| IPv6 | false | - | - | - | - | tcp connect timeout after 9999ms |
+| IPv4 | false | - | - | - | - | proxy request failed, cannot connect to the specified address. It looks like you might be trying to connect to a HTTP-based service — consider using fetch instead |
+| IPv6 | false | - | - | - | - | proxy request failed, cannot connect to the specified address. It looks like you might be trying to connect to a HTTP-based service — consider using fetch instead |
 
 ### 156.246.92.139:443
 
@@ -848,12 +850,12 @@ The requested URL "&#91;no&#32;URL&#93;", is  |
 
 | 探针 | 状态 | 连接(ms) | TLS(ms) | HTTP(ms) | 状态码 | 错误信息 |
 |------|------|----------|---------|----------|--------|----------|
-| IPv4 | false | 166 | 162 | 328 | 400 | unexpected status: 400 body: <HTML><HEAD>
+| IPv4 | false | 165 | 162 | 334 | 400 | unexpected status: 400 body: <HTML><HEAD>
 <TITLE>Invalid URL</TITLE>
 </HEAD><BODY>
 <H1>Invalid URL</H1>
 The requested URL "&#91;no&#32;URL&#93;", is  |
-| IPv6 | false | 186 | 182 | 379 | 400 | unexpected status: 400 body: <HTML><HEAD>
+| IPv6 | false | 164 | 163 | 328 | 400 | unexpected status: 400 body: <HTML><HEAD>
 <TITLE>Invalid URL</TITLE>
 </HEAD><BODY>
 <H1>Invalid URL</H1>
@@ -863,14 +865,14 @@ The requested URL "&#91;no&#32;URL&#93;", is  |
 
 | 探针 | 状态 | 连接(ms) | TLS(ms) | HTTP(ms) | 状态码 | 错误信息 |
 |------|------|----------|---------|----------|--------|----------|
-| IPv4 | false | - | - | - | - | proxy request failed, cannot connect to the specified address. It looks like you might be trying to connect to a HTTP-based service — consider using fetch instead |
+| IPv4 | false | - | - | - | - | tcp connect timeout after 9999ms |
 | IPv6 | false | - | - | - | - | tcp connect timeout after 9999ms |
 
 ### 151.241.129.141:443
 
 | 探针 | 状态 | 连接(ms) | TLS(ms) | HTTP(ms) | 状态码 | 错误信息 |
 |------|------|----------|---------|----------|--------|----------|
-| IPv4 | false | - | - | - | - | proxy request failed, cannot connect to the specified address. It looks like you might be trying to connect to a HTTP-based service — consider using fetch instead |
+| IPv4 | false | - | - | - | - | tcp connect timeout after 9999ms |
 | IPv6 | false | - | - | - | - | tcp connect timeout after 9999ms |
 
 ### 153.121.45.101:443
@@ -961,8 +963,8 @@ The requested URL "&#91;no&#32;URL&#93;", is  |
 
 | 探针 | 状态 | 连接(ms) | TLS(ms) | HTTP(ms) | 状态码 | 错误信息 |
 |------|------|----------|---------|----------|--------|----------|
-| IPv4 | false | - | - | - | - | tcp connect timeout after 9999ms |
-| IPv6 | false | - | - | - | - | tcp connect timeout after 9999ms |
+| IPv4 | false | - | - | - | - | proxy request failed, cannot connect to the specified address |
+| IPv6 | false | - | - | - | - | proxy request failed, cannot connect to the specified address |
 
 ### 147.79.20.149:9443
 
@@ -986,13 +988,6 @@ The requested URL "&#91;no&#32;URL&#93;", is  |
 | IPv6 | false | - | - | - | - | proxy request failed, cannot connect to the specified address |
 
 ### 160.16.72.181:8081
-
-| 探针 | 状态 | 连接(ms) | TLS(ms) | HTTP(ms) | 状态码 | 错误信息 |
-|------|------|----------|---------|----------|--------|----------|
-| IPv4 | false | - | - | - | - | tcp connect timeout after 9999ms |
-| IPv6 | false | - | - | - | - | tcp connect timeout after 9999ms |
-
-### 166.88.95.214:51294
 
 | 探针 | 状态 | 连接(ms) | TLS(ms) | HTTP(ms) | 状态码 | 错误信息 |
 |------|------|----------|---------|----------|--------|----------|
@@ -1185,8 +1180,8 @@ The requested URL "&#91;no&#32;URL&#93;", is  |
 
 | 探针 | 状态 | 连接(ms) | TLS(ms) | HTTP(ms) | 状态码 | 错误信息 |
 |------|------|----------|---------|----------|--------|----------|
-| IPv4 | false | 161 | 158 | 312 | 200 | invalid json response: Unexpected token '<', "<!DOCTYPE "... is not valid JSON |
-| IPv6 | false | 166 | 161 | 328 | 200 | invalid json response: Unexpected token '<', "<!DOCTYPE "... is not valid JSON |
+| IPv4 | false | 157 | 154 | 305 | 200 | invalid json response: Unexpected token '<', "<!DOCTYPE "... is not valid JSON |
+| IPv6 | false | 167 | 175 | 329 | 200 | invalid json response: Unexpected token '<', "<!DOCTYPE "... is not valid JSON |
 
 ### 103.47.186.14:443
 
@@ -1297,15 +1292,15 @@ The requested URL "&#91;no&#32;URL&#93;", is  |
 
 | 探针 | 状态 | 连接(ms) | TLS(ms) | HTTP(ms) | 状态码 | 错误信息 |
 |------|------|----------|---------|----------|--------|----------|
-| IPv4 | false | 350 | - | - | - | TLS Alert: level=2, desc=112 |
-| IPv6 | false | 346 | - | - | - | TLS Alert: level=2, desc=112 |
+| IPv4 | false | 329 | - | - | - | TLS Alert: level=2, desc=112 |
+| IPv6 | false | 331 | - | - | - | TLS Alert: level=2, desc=112 |
 
 ### 149.62.44.249:443
 
 | 探针 | 状态 | 连接(ms) | TLS(ms) | HTTP(ms) | 状态码 | 错误信息 |
 |------|------|----------|---------|----------|--------|----------|
-| IPv4 | false | 520 | - | - | - | TLS Alert: level=2, desc=80 |
-| IPv6 | false | 501 | - | - | - | TLS Alert: level=2, desc=80 |
+| IPv4 | false | 479 | - | - | - | TLS Alert: level=2, desc=80 |
+| IPv6 | false | 479 | - | - | - | TLS Alert: level=2, desc=80 |
 
 ### 154.19.186.134:443
 
@@ -1332,15 +1327,15 @@ The requested URL "&#91;no&#32;URL&#93;", is  |
 
 | 探针 | 状态 | 连接(ms) | TLS(ms) | HTTP(ms) | 状态码 | 错误信息 |
 |------|------|----------|---------|----------|--------|----------|
-| IPv4 | false | 2927 | 415 | 531 | 404 | unexpected status: 404 body: Not Found - Request ID: 01MA3J1SC1VPWDWV4ZD6D2XSS7 |
-| IPv6 | false | 2924 | 410 | 524 | 404 | unexpected status: 404 body: Not Found - Request ID: 01MA3J1SBRJ2VDF55ED583TVB7 |
+| IPv4 | false | 4044 | 304 | 305 | 404 | unexpected status: 404 body: Not Found - Request ID: 01MA641QYH60RV1FTGC1J1207J |
+| IPv6 | false | 4044 | 305 | 305 | 404 | unexpected status: 404 body: Not Found - Request ID: 01MA641QYG031K3T8KKQZ8SKYJ |
 
 ### 154.36.176.84:443
 
 | 探针 | 状态 | 连接(ms) | TLS(ms) | HTTP(ms) | 状态码 | 错误信息 |
 |------|------|----------|---------|----------|--------|----------|
-| IPv4 | false | 3189 | 263 | 813 | 200 | invalid json response: Unexpected token '<', "<!DOCTYPE "... is not valid JSON |
-| IPv6 | false | 3209 | 278 | 864 | 200 | invalid json response: Unexpected token '<', "<!DOCTYPE "... is not valid JSON |
+| IPv4 | false | 4198 | 151 | 461 | 200 | invalid json response: Unexpected token '<', "<!DOCTYPE "... is not valid JSON |
+| IPv6 | false | 4198 | 152 | 460 | 200 | invalid json response: Unexpected token '<', "<!DOCTYPE "... is not valid JSON |
 
 ### 154.83.91.206:443
 
@@ -1353,8 +1348,8 @@ The requested URL "&#91;no&#32;URL&#93;", is  |
 
 | 探针 | 状态 | 连接(ms) | TLS(ms) | HTTP(ms) | 状态码 | 错误信息 |
 |------|------|----------|---------|----------|--------|----------|
-| IPv4 | false | 4002 | 213 | 469 | 404 | unexpected status: 404 |
-| IPv6 | false | 4214 | 212 | 470 | 404 | unexpected status: 404 |
+| IPv4 | false | 5883 | 168 | 378 | 404 | unexpected status: 404 |
+| IPv6 | false | 5870 | 155 | 349 | 404 | unexpected status: 404 |
 
 ### 154.83.93.180:443
 
@@ -1364,4 +1359,4 @@ The requested URL "&#91;no&#32;URL&#93;", is  |
 | IPv6 | false | - | - | - | - | tcp connect timeout after 9999ms |
 
 
-> 本报告由 GitHub Actions 自动生成，每日 2026-12-18 更新。
+> 本报告由 GitHub Actions 自动生成，每日 2026-12-19 更新。
